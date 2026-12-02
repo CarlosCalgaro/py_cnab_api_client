@@ -22,3 +22,4 @@ class Boleto(BaseModel):
   nosso_numero: str = Field(..., min_length=1, description="Nosso número (obrigatório)")
   posto: str = Field(..., min_length=1, description="Posto de atendimento (obrigatório)")
   byte_idt: str = Field(default='1', min_length=1, description="Byte identificador (obrigatório)")
+  instrucoes: Optional[str] = Field(default=None, description="Instruções impressas no boleto")
